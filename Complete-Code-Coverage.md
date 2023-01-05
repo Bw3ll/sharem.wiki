@@ -18,3 +18,7 @@ Discussion on some of these features follows:
 * Highly verbose code coverage debugging info can be displayed to the screen if desirable. This likely would not be of much interest to most people.
 
 * If code coverage is used, then offsets for addressed that were traversed as instructions can be displayed in green, while non-traversed code or data will be in cyan. This could be useful if someone is trying to figure out if a patch of code got hit via code coverage. All data - even those accessed - will also be in cyan.
+
+All of these settings can also be configured via the config file, at sharem\sharem\sharem\sharem\config.cfg  as indeed many settings can be tweaked there. Note that if you make changes in the config file in the UI, you can also save the config, updating what you used in that session, to the config file.
+
+![](https://raw.githubusercontent.com/Bw3ll/sharem/testing/sharem/SHAREM_images/config.jpg)
